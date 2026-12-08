@@ -56,3 +56,9 @@ body.nl-open { overflow: hidden; }
 .proof__cj textarea { font: 400 .9rem/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; }
 @media (max-width: 980px) { .proof__grid { grid-template-columns: 1fr; } }
 @media (max-width: 520px) { .proof__sides { grid-template-columns: 1fr; } }
+
+/* ---------- Announcement bar ---------- */
+.announce { background: var(--charcoal); color: #e9e3d9; }
+.announce__inner { padding-block: 10px; text-align: center; }
+.announce p { margin: 0; font: 400 .8rem/1.5 var(--sans); letter-spacing: .03em; }
+.announce a { color: var(--champagne); text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }

@@ -41,6 +41,7 @@
 </head>
 <body class="template-{{ template.name }}">
   <a class="sr-only" href="#main">Skip to content</a>
+  {% section 'announcement-bar' %}
   {% sections 'header-group' %}
   <main id="main" role="main">
     {{ content_for_layout }}

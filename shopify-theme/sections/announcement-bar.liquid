@@ -1,0 +1,32 @@
+{%- comment -%}
+  Announcement bar above the header. Hides itself automatically after the
+  "Hide after" date, so seasonal messages don't linger.
+{%- endcomment -%}
+{%- liquid
+  assign s = section.settings
+  assign today = 'now' | date: '%Y-%m-%d'
+  assign show = s.enabled
+  if s.hide_after != blank and today > s.hide_after
+    assign show = false
+  endif
+  assign link = s.link | default: settings.signature_product.url
+-%}
+{%- if show and s.text != blank -%}
+<div class="announce" role="region" aria-label="Announcement">
+  <div class="wrap announce__inner">
+    <p>{{ s.text }}{% if s.link_label != blank and link != blank %} <a href="{{ link }}{% if s.link == blank %}#personalise{% endif %}">{{ s.link_label }}</a>{% endif %}</p>
+  </div>
+</div>
+{%- endif -%}
+{% schema %}
+{
+  "name": "Announcement bar",
+  "settings": [
+    { "type": "checkbox", "id": "enabled", "label": "Show the bar", "default": true },
+    { "type": "textarea", "id": "text", "label": "Message", "default": "Ordering a Christmas gift? Each necklace is engraved to order — orders placed now arrive in early January, just in time for the new year." },
+    { "type": "text", "id": "link_label", "label": "Link label", "default": "Personalise yours" },
+    { "type": "url", "id": "link", "label": "Link", "info": "Leave empty to link to the necklace." },
+    { "type": "text", "id": "hide_after", "label": "Hide after (YYYY-MM-DD)", "default": "2026-12-25", "info": "The bar disappears automatically after this date. Leave empty to keep it showing." }
+  ]
+}
+{% endschema %}
