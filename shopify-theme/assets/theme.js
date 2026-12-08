@@ -50,7 +50,14 @@
       const opt = (it.options_with_values || []).map((o) => o.value).join(" ");
       return `${p["Personalisation ref"] || "Necklace"} (${opt} x${it.quantity}): ${location.origin}/pages/engraving-proof?${q}`;
     });
-    const note = items.map((it) => {
+    // Plain-English font descriptions: the engraver uses their own font names.
+    const FONT = {
+      classic: "Classic = elegant serif, like Times New Roman",
+      modern: "Modern = plain sans-serif, like Arial (NOT script/handwriting)",
+      script: "Script = flowing cursive handwriting",
+      minimal: "Minimal = thin capital letters, like Futura Light",
+    };
+    const note = items.map((it, i) => {
       const p = it.properties;
       const opt = (it.options_with_values || []).map((o) => o.value).join(" ");
       const side = (arr) => (arr.length ? arr.map((l) => `"${l}"`).join(" / ") : "none");
@@ -58,7 +65,8 @@
         `ENGRAVING ${p["Personalisation ref"] || ""} — ${opt} x${it.quantity}`,
         `Front: ${side(parse(p._front))}`,
         `Back: ${side(parse(p._back))}`,
-        `Font: ${p["Engraving style"] || "Classic"}. Centre on the 20mm disc, clear of the hole.`,
+        `Font: ${FONT[p._font] || p["Engraving style"] || "Classic"}.`,
+        `Centre on the 20mm disc, clear of the hole. Match the exact design here: ${lines[i].split(": ").slice(1).join(": ")}`,
       ].join("\n");
     }).join("\n\n");
     const want = lines.join("\n");

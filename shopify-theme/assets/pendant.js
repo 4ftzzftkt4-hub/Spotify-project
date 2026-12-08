@@ -27,23 +27,41 @@
   }
 
   /* Fit up to 3 lines of text inside a circle of radius r. */
+  /* Measure real glyph widths when a canvas is available (the browser),
+     so every lettering style fills the disc the way the engraver does:
+     the widest line spans up to ~80% of the disc, like the real pieces.
+     Falls back to average character widths elsewhere. */
+  let mctx = null;
+  function textWidth(t, size, font) {
+    if (typeof document !== "undefined") {
+      if (!mctx) mctx = document.createElement("canvas").getContext("2d");
+      if (mctx && font && font.css) {
+        mctx.font = `${font.weight || 400} ${size}px ${font.css}`;
+        const s = font.upper ? t.toUpperCase() : t;
+        return mctx.measureText(s).width + (font.upper ? s.length * size * 0.12 : 0);
+      }
+    }
+    const f = font && font.id === "script" ? 0.48 : font && font.upper ? 0.66 : 0.56;
+    return t.length * size * f;
+  }
+
   function layoutText(lines, font, r) {
     const clean = lines.map((l) => (l || "").trim()).filter(Boolean);
     if (!clean.length) return [];
     const n = clean.length;
-    const widthFactor = font && font.id === "script" ? 0.48 : font && font.upper ? 0.66 : 0.56;
     const lineGap = 1.18;
-    // largest size where every line fits its chord
-    let size = r * (n === 1 ? 0.5 : n === 2 ? 0.36 : 0.27);
-    for (let i = 0; i < 40; i++) {
+    // largest size where every line fits its chord (script has small lowercase, so it may run taller)
+    const cap = font && font.id === "script" ? 1.35 : 1;
+    let size = r * cap * (n === 1 ? 0.5 : n === 2 ? 0.36 : 0.27);
+    for (let i = 0; i < 60; i++) {
       const total = size * lineGap * (n - 1);
       const fits = clean.every((t, idx) => {
         const y = -total / 2 + idx * size * lineGap;
         const half = Math.sqrt(Math.max(0, (r * 0.8) ** 2 - (Math.abs(y) + size * 0.45) ** 2));
-        return t.length * size * widthFactor <= half * 2;
+        return textWidth(t, size, font) <= half * 2;
       });
       if (fits) break;
-      size *= 0.93;
+      size *= 0.95;
     }
     const total = size * lineGap * (n - 1);
     return clean.map((t, idx) => ({ text: font && font.upper ? t.toUpperCase() : t, y: -total / 2 + idx * size * lineGap, size }));

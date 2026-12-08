@@ -21,7 +21,7 @@
           "type": "tab",
           "settings": {
             "title": "Shipping & returns",
-            "content": "<p>Delivery options and estimates are shown at checkout.</p><p>Because each necklace is made to your personalisation, we can’t accept change-of-mind returns on personalised pieces. This doesn’t affect your rights under the Australian Consumer Law. <a href=\"/policies/refund-policy\">Returns policy</a></p>"
+            "content": "<p>Every necklace is engraved to order: allow about 5 business days to engrave and dispatch, then about 2–3 weeks for tracked delivery — 3–4 weeks in total. Shipping is free within Australia.</p><p>Because each necklace is made to your personalisation, we can’t accept change-of-mind returns on personalised pieces. This doesn’t affect your rights under the Australian Consumer Law. <a href=\"/policies/refund-policy\">Returns policy</a></p>"
           }
         }
       },
@@ -67,7 +67,7 @@
         "item-6": {
           "type": "item",
           "settings": {
-            "text": "Review the estimated delivery time at checkout."
+            "text": "Allow 3–4 weeks for engraving and delivery."
           }
         },
         "item-7": {

@@ -6,9 +6,9 @@
   const S = window.STORE;
   const BASES = (S.images && S.images.engraveBase) || {};
   const INK = {
-    steel: { ink: "rgba(78,82,88,.9)", lift: "rgba(255,255,255,.55)" },
-    gold: { ink: "rgba(112,78,28,.85)", lift: "rgba(255,246,220,.5)" },
-    rose: { ink: "rgba(118,64,50,.85)", lift: "rgba(255,240,234,.5)" },
+    steel: { ink: "rgba(150,153,158,.9)", lift: "rgba(255,255,255,.55)" },
+    gold: { ink: "rgba(168,148,112,.85)", lift: "rgba(255,246,220,.5)" },
+    rose: { ink: "rgba(172,138,126,.85)", lift: "rgba(255,240,234,.5)" },
   };
   const imgCache = {};
   let grain;
