@@ -4,15 +4,15 @@ Drafted for an Australian sole-trader store selling personalised, made-to-order 
 through CJdropshipping. They are a starting point, not legal advice — have them checked before relying on them.
 Fill in the [square-bracket] details first.
 
-Placeholders: **[Legal name]** (your name, or your company), **[ABN]** (14 168 574 032 is the ABN on the
-old SlateStream policies — use it only if it's yours and you'll trade Keep Close under it), **[Email]**
+Placeholders: **Will Wright** (your name, or your company), **14 168 574 032** (14 168 574 032 is the ABN on the
+old SlateStream policies — use it only if it's yours and you'll trade Keep Close under it), **SlateStream20@gmail.com**
 (an address you check, ideally a Keep Close one), **[Date]**.
 
 ---
 
 ## Refund policy
 
-**Last updated: [Date]**
+**Last updated: 8 December 2026**
 
 Every Keep Close necklace is engraved to order with the details you choose, so it can’t be resold.
 
@@ -27,7 +27,7 @@ repaired or replaced if the goods fail to be of acceptable quality and the failu
 major failure.
 
 **Faulty, damaged or wrong items.** If your necklace arrives faulty or damaged, or the engraving doesn’t match
-what you entered on your order, email us at [Email] within 30 days of delivery with your order number and
+what you entered on your order, email us at SlateStream20@gmail.com within 30 days of delivery with your order number and
 photos. We’ll arrange a remake, replacement or refund. You won’t need to pay to send anything back.
 
 **Mistakes in the text you entered.** We engrave exactly what you type. If you notice a mistake, email us
@@ -39,7 +39,7 @@ straight away — we’ll do our best to correct it if your necklace hasn’t go
 
 ## Shipping policy
 
-**Last updated: [Date]**
+**Last updated: 8 December 2026**
 
 **Where we ship.** We currently ship within Australia.
 
@@ -56,7 +56,7 @@ tracking link may show no movement for the first few days while your necklace is
 attract import duty in Australia.
 
 **Lost or delayed parcels.** If your tracking hasn’t updated for 10 business days, or your order hasn’t arrived
-within 6 weeks, email [Email] with your order number and we’ll investigate and, if needed, remake or refund it.
+within 6 weeks, email SlateStream20@gmail.com with your order number and we’ll investigate and, if needed, remake or refund it.
 
 **Address.** Please check your delivery address at checkout. If a parcel is returned to us because of an
 incorrect address, we can re-send it, but the re-delivery cost may be charged.
@@ -65,9 +65,9 @@ incorrect address, we can re-send it, but the re-delivery cost may be charged.
 
 ## Privacy policy
 
-**Last updated: [Date]**
+**Last updated: 8 December 2026**
 
-Keep Close is operated by [Legal name] (ABN [ABN]). We handle personal information in line with the
+Keep Close is operated by Will Wright (ABN 14 168 574 032). We handle personal information in line with the
 *Privacy Act 1988* (Cth) and the Australian Privacy Principles.
 
 **What we collect.** Your name, email, phone number and delivery address; your order details, including the
@@ -95,7 +95,7 @@ your necklace is engraved and dispatched), Canada and the United States.
 used. You can block cookies in your browser, but parts of the store may not work.
 
 **Your choices.** You can ask to access or correct the personal information we hold about you, or make a
-complaint, by emailing [Email]. We’ll respond within 30 days. If you’re not satisfied, you can contact the
+complaint, by emailing SlateStream20@gmail.com. We’ll respond within 30 days. If you’re not satisfied, you can contact the
 Office of the Australian Information Commissioner at oaic.gov.au.
 
 **Changes.** We may update this policy; the date at the top shows the latest version.
@@ -104,10 +104,10 @@ Office of the Australian Information Commissioner at oaic.gov.au.
 
 ## Terms of service
 
-**Last updated: [Date]**
+**Last updated: 8 December 2026**
 
 These terms apply when you use the Keep Close online store and buy from us. Keep Close is operated by
-[Legal name] (ABN [ABN]). By placing an order you agree to them.
+Will Wright (ABN 14 168 574 032). By placing an order you agree to them.
 
 1. **Your order.** When you order, you’re offering to buy the necklace you chose with the personalisation you
    entered. A contract is formed when we confirm your order by email.
@@ -128,26 +128,26 @@ These terms apply when you use the Keep Close online store and buy from us. Keep
    liability for a product is limited to remaking, replacing or refunding it, except where the Australian
    Consumer Law says otherwise.
 9. **Changes.** We may update these terms; the version on our site when you order applies to that order.
-10. **Law.** These terms are governed by the laws of [Queensland], Australia.
+10. **Law.** These terms are governed by the laws of Queensland, Australia.
 
-Contact: [Email]
+Contact: SlateStream20@gmail.com
 
 ---
 
 ## Contact information
 
 Trade name: Keep Close
-Operated by: [Legal name]
-ABN: [ABN]
-Email: [Email]
+Operated by: Will Wright
+ABN: 14 168 574 032
+Email: SlateStream20@gmail.com
 
 ---
 
 ## Legal notice
 
-**Last updated: [Date]**
+**Last updated: 8 December 2026**
 
-This website is operated by [Legal name], trading as Keep Close (ABN [ABN]). Email: [Email].
+This website is operated by Will Wright, trading as Keep Close (ABN 14 168 574 032). Email: SlateStream20@gmail.com.
 
 Product photos include styled and digitally created images. Each necklace is engraved to order, and the
 on-screen engraving preview is an illustration to help you check your text and layout — the finished piece
