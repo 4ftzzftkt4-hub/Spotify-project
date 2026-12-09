@@ -20,6 +20,13 @@
     <section class="buy" id="personalise" aria-labelledby="title">
       <span class="eyebrow">{{ section.settings.eyebrow }}</span>
       <h1 id="title">{{ product.title }}</h1>
+      {%- assign rcount = product.metafields.reviews.rating_count.value | default: 0 -%}
+      {%- if rcount > 0 -%}
+        <a class="buy__rating" href="#reviews">
+          {%- render 'stars', rating: product.metafields.reviews.rating.value.rating, scale: product.metafields.reviews.rating.value.scale_max -%}
+          <span>{{ product.metafields.reviews.rating.value.rating | round: 1 }} · {{ rcount }} review{% if rcount != 1 %}s{% endif %}</span>
+        </a>
+      {%- endif -%}
       {%- if section.settings.intro != blank %}<p class="buy__intro">{{ section.settings.intro }}</p>{% endif -%}
       <p class="buy__price" id="price" aria-live="polite">{{ current.price | money }}</p>
 

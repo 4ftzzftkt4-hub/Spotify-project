@@ -62,3 +62,33 @@ body.nl-open { overflow: hidden; }
 .announce__inner { padding-block: 10px; text-align: center; }
 .announce p { margin: 0; font: 400 .8rem/1.5 var(--sans); letter-spacing: .03em; }
 .announce a { color: var(--champagne); text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+
+/* ---------- Reviews ---------- */
+.stars { position: relative; display: inline-block; font-size: 1.05rem; letter-spacing: .12em; line-height: 1; color: var(--beige); }
+.stars > span { background: linear-gradient(90deg, var(--champagne-deep) var(--fill), var(--beige) var(--fill)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.buy__rating { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 12px; font-size: .82rem; color: var(--muted); }
+.buy__rating:hover span { text-decoration: underline; text-underline-offset: 3px; }
+.reviews__summary { display: flex; align-items: center; justify-content: center; gap: 22px; padding: 26px; margin-bottom: 28px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); text-align: left; }
+.reviews__avg { font: 400 3.4rem/1 var(--serif); color: var(--charcoal); margin: 0; }
+.reviews__summary .stars { font-size: 1.3rem; }
+.reviews__count { margin: 6px 0 2px; font-size: .9rem; }
+.reviews__summary .fine { margin: 0; max-width: 34ch; }
+
+/* Judge.me widget, restyled to match Keep Close */
+.reviews .jdgm-widget, .reviews .jdgm-widget * { font-family: var(--sans) !important; }
+.reviews .jdgm-rev-widg { border: 0 !important; padding: 0 !important; color: var(--ink) !important; }
+.reviews .jdgm-rev-widg__title { display: none !important; }
+.reviews .jdgm-star { color: var(--champagne-deep) !important; }
+.reviews .jdgm-histogram__bar { background: var(--linen) !important; }
+.reviews .jdgm-histogram__bar-content { background: var(--champagne-deep) !important; }
+.reviews .jdgm-rev { border-top: 1px solid var(--line) !important; padding: 24px 0 !important; }
+.reviews .jdgm-rev__title { font-family: var(--serif) !important; font-size: 1.2rem !important; font-weight: 500 !important; color: var(--charcoal) !important; }
+.reviews .jdgm-rev__body, .reviews .jdgm-rev__author, .reviews .jdgm-rev__timestamp { color: var(--muted) !important; }
+.reviews .jdgm-rev__buyer-badge { background: var(--ivory) !important; color: var(--champagne-deep) !important; border-radius: 20px !important; }
+.reviews .jdgm-rev__pic-img, .reviews .jdgm-gallery img { border-radius: 2px !important; object-fit: cover; }
+.reviews .jdgm-write-rev-link, .reviews .jdgm-btn, .reviews .jdgm-paginate__load-more {
+  background: var(--charcoal) !important; border: 1px solid var(--charcoal) !important; color: var(--paper) !important;
+  border-radius: var(--radius) !important; font: 500 .74rem/1 var(--sans) !important; letter-spacing: .2em !important;
+  text-transform: uppercase !important; padding: 16px 26px !important; }
+.reviews .jdgm-btn--border { background: transparent !important; color: var(--charcoal) !important; }
+.reviews .jdgm-form input, .reviews .jdgm-form textarea { border: 1px solid var(--beige) !important; border-radius: var(--radius) !important; background: var(--paper) !important; }

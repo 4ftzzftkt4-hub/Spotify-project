@@ -1,0 +1,6 @@
+{%- comment -%} Star rating, filled to the exact average. Params: rating (number), scale (default 5) {%- endcomment -%}
+{%- liquid
+  assign s = scale | default: 5
+  assign pct = rating | times: 100.0 | divided_by: s
+-%}
+<span class="stars" style="--fill: {{ pct | round: 1 }}%" role="img" aria-label="{{ rating | round: 1 }} out of {{ s }} stars"><span aria-hidden="true">★★★★★</span></span>
