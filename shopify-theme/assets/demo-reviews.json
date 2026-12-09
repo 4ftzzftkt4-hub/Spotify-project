@@ -1,0 +1,1005 @@
+{
+ "notice": "FICTIONAL DEMO REVIEWS - preview only, never shown to customers",
+ "reviews": [
+  {
+   "id": 1,
+   "demo": true,
+   "author": "Demo reviewer #1",
+   "rating": 4,
+   "title": "Nice quality",
+   "body": "Great finish and a good chain. Delivery took a little longer than I hoped.",
+   "finish": "Silver",
+   "date": "2026-07-23"
+  },
+  {
+   "id": 2,
+   "demo": true,
+   "author": "Demo reviewer #2",
+   "rating": 5,
+   "title": "Perfect date engraving",
+   "body": "We engraved our wedding date on the back. Crisp numbers and easy to read.",
+   "finish": "Silver",
+   "date": "2026-07-22"
+  },
+  {
+   "id": 3,
+   "demo": true,
+   "author": "Demo reviewer #3",
+   "rating": 5,
+   "title": "Worth the wait",
+   "body": "Took a few weeks to arrive, but it is clearly made to order and the result is lovely.",
+   "finish": "Gold",
+   "date": "2026-06-18"
+  },
+  {
+   "id": 4,
+   "demo": true,
+   "author": "Demo reviewer #4",
+   "rating": 5,
+   "title": "Worth the wait",
+   "body": "Took a few weeks to arrive, but it is clearly made to order and the result is lovely.",
+   "finish": "Gold",
+   "date": "2026-09-08"
+  },
+  {
+   "id": 5,
+   "demo": true,
+   "author": "Demo reviewer #5",
+   "rating": 5,
+   "title": "A gift that landed",
+   "body": "Bought this for my sister's birthday with her initials on the front. She has not taken it off.",
+   "finish": "Silver",
+   "date": "2026-08-09"
+  },
+  {
+   "id": 6,
+   "demo": true,
+   "author": "Demo reviewer #6",
+   "rating": 4,
+   "title": "Nice quality",
+   "body": "Great finish and a good chain. Delivery took a little longer than I hoped.",
+   "finish": "Gold",
+   "date": "2026-11-08"
+  },
+  {
+   "id": 7,
+   "demo": true,
+   "author": "Demo reviewer #7",
+   "rating": 5,
+   "title": "Perfect date engraving",
+   "body": "We engraved our wedding date on the back. Crisp numbers and easy to read.",
+   "finish": "Silver",
+   "date": "2026-10-10"
+  },
+  {
+   "id": 8,
+   "demo": true,
+   "author": "Demo reviewer #8",
+   "rating": 4,
+   "title": "Happy with it",
+   "body": "The script lettering looks elegant. Would have liked a gift box included.",
+   "finish": "Gold",
+   "date": "2026-09-13"
+  },
+  {
+   "id": 9,
+   "demo": true,
+   "author": "Demo reviewer #9",
+   "rating": 4,
+   "title": "Good gift",
+   "body": "Looks lovely on. The polished surface does show fingerprints, so I keep a cloth handy.",
+   "finish": "Gold",
+   "date": "2026-10-14"
+  },
+  {
+   "id": 10,
+   "demo": true,
+   "author": "Demo reviewer #10",
+   "rating": 2,
+   "title": "Not quite what I hoped",
+   "body": "The lettering style was different from what I chose in the preview.",
+   "finish": "Silver",
+   "date": "2026-11-01"
+  },
+  {
+   "id": 11,
+   "demo": true,
+   "author": "Demo reviewer #11",
+   "rating": 4,
+   "title": "Good gift",
+   "body": "Looks lovely on. The polished surface does show fingerprints, so I keep a cloth handy.",
+   "finish": "Silver",
+   "date": "2026-11-15"
+  },
+  {
+   "id": 12,
+   "demo": true,
+   "author": "Demo reviewer #12",
+   "rating": 5,
+   "title": "Lovely everyday piece",
+   "body": "Small enough to wear every day, and the mirror finish looks far more expensive than it was.",
+   "finish": "Silver",
+   "date": "2026-11-13"
+  },
+  {
+   "id": 13,
+   "demo": true,
+   "author": "Demo reviewer #13",
+   "rating": 5,
+   "title": "Worth the wait",
+   "body": "Took a few weeks to arrive, but it is clearly made to order and the result is lovely.",
+   "finish": "Gold",
+   "date": "2026-09-05"
+  },
+  {
+   "id": 14,
+   "demo": true,
+   "author": "Demo reviewer #14",
+   "rating": 5,
+   "title": "Beautiful finish",
+   "body": "The gold tone is warm and even. Chain feels sturdy and the clasp is easy to use.",
+   "finish": "Rose gold",
+   "date": "2026-10-10"
+  },
+  {
+   "id": 15,
+   "demo": true,
+   "author": "Demo reviewer #15",
+   "rating": 5,
+   "title": "Worth the wait",
+   "body": "Took a few weeks to arrive, but it is clearly made to order and the result is lovely.",
+   "finish": "Gold",
+   "date": "2026-08-09"
+  },
+  {
+   "id": 16,
+   "demo": true,
+   "author": "Demo reviewer #16",
+   "rating": 5,
+   "title": "Exactly as previewed",
+   "body": "The engraving came out just like the preview. Clean lettering, centred, and the polished disc catches the light.",
+   "finish": "Rose gold",
+   "date": "2026-06-29"
+  },
+  {
+   "id": 17,
+   "demo": true,
+   "author": "Demo reviewer #17",
+   "rating": 5,
+   "title": "A gift that landed",
+   "body": "Bought this for my sister's birthday with her initials on the front. She has not taken it off.",
+   "finish": "Silver",
+   "date": "2026-06-28"
+  },
+  {
+   "id": 18,
+   "demo": true,
+   "author": "Demo reviewer #18",
+   "rating": 5,
+   "title": "A gift that landed",
+   "body": "Bought this for my sister's birthday with her initials on the front. She has not taken it off.",
+   "finish": "Silver",
+   "date": "2026-10-19"
+  },
+  {
+   "id": 19,
+   "demo": true,
+   "author": "Demo reviewer #19",
+   "rating": 5,
+   "title": "Beautiful finish",
+   "body": "The gold tone is warm and even. Chain feels sturdy and the clasp is easy to use.",
+   "finish": "Gold",
+   "date": "2026-08-26"
+  },
+  {
+   "id": 20,
+   "demo": true,
+   "author": "Demo reviewer #20",
+   "rating": 4,
+   "title": "Nice quality",
+   "body": "Great finish and a good chain. Delivery took a little longer than I hoped.",
+   "finish": "Rose gold",
+   "date": "2026-10-29"
+  },
+  {
+   "id": 21,
+   "demo": true,
+   "author": "Demo reviewer #21",
+   "rating": 2,
+   "title": "Not quite what I hoped",
+   "body": "The lettering style was different from what I chose in the preview.",
+   "finish": "Rose gold",
+   "date": "2026-06-04"
+  },
+  {
+   "id": 22,
+   "demo": true,
+   "author": "Demo reviewer #22",
+   "rating": 5,
+   "title": "Beautiful finish",
+   "body": "The gold tone is warm and even. Chain feels sturdy and the clasp is easy to use.",
+   "finish": "Gold",
+   "date": "2026-10-23"
+  },
+  {
+   "id": 23,
+   "demo": true,
+   "author": "Demo reviewer #23",
+   "rating": 3,
+   "title": "Nice but small",
+   "body": "Pretty necklace, but the pendant is smaller than I expected. Check the 20 mm size first.",
+   "finish": "Gold",
+   "date": "2026-06-01"
+  },
+  {
+   "id": 24,
+   "demo": true,
+   "author": "Demo reviewer #24",
+   "rating": 4,
+   "title": "Really pretty",
+   "body": "Love the necklace. The engraving is slightly smaller than I imagined, but it reads clearly.",
+   "finish": "Silver",
+   "date": "2026-11-20"
+  },
+  {
+   "id": 25,
+   "demo": true,
+   "author": "Demo reviewer #25",
+   "rating": 5,
+   "title": "Exactly as previewed",
+   "body": "The engraving came out just like the preview. Clean lettering, centred, and the polished disc catches the light.",
+   "finish": "Gold",
+   "date": "2026-10-06"
+  },
+  {
+   "id": 26,
+   "demo": true,
+   "author": "Demo reviewer #26",
+   "rating": 5,
+   "title": "Lovely everyday piece",
+   "body": "Small enough to wear every day, and the mirror finish looks far more expensive than it was.",
+   "finish": "Gold",
+   "date": "2026-12-02"
+  },
+  {
+   "id": 27,
+   "demo": true,
+   "author": "Demo reviewer #27",
+   "rating": 3,
+   "title": "Slow delivery",
+   "body": "The necklace itself is good. It took nearly four weeks to arrive.",
+   "finish": "Gold",
+   "date": "2026-07-19"
+  },
+  {
+   "id": 28,
+   "demo": true,
+   "author": "Demo reviewer #28",
+   "rating": 5,
+   "title": "Worth the wait",
+   "body": "Took a few weeks to arrive, but it is clearly made to order and the result is lovely.",
+   "finish": "Rose gold",
+   "date": "2026-09-03"
+  },
+  {
+   "id": 29,
+   "demo": true,
+   "author": "Demo reviewer #29",
+   "rating": 3,
+   "title": "Okay overall",
+   "body": "The engraving is fine but lighter than in the photos. Still a nice everyday piece.",
+   "finish": "Silver",
+   "date": "2026-11-07"
+  },
+  {
+   "id": 30,
+   "demo": true,
+   "author": "Demo reviewer #30",
+   "rating": 5,
+   "title": "Perfect date engraving",
+   "body": "We engraved our wedding date on the back. Crisp numbers and easy to read.",
+   "finish": "Rose gold",
+   "date": "2026-11-16"
+  },
+  {
+   "id": 31,
+   "demo": true,
+   "author": "Demo reviewer #31",
+   "rating": 5,
+   "title": "Worth the wait",
+   "body": "Took a few weeks to arrive, but it is clearly made to order and the result is lovely.",
+   "finish": "Silver",
+   "date": "2026-07-29"
+  },
+  {
+   "id": 32,
+   "demo": true,
+   "author": "Demo reviewer #32",
+   "rating": 4,
+   "title": "Nice quality",
+   "body": "Great finish and a good chain. Delivery took a little longer than I hoped.",
+   "finish": "Silver",
+   "date": "2026-08-12"
+  },
+  {
+   "id": 33,
+   "demo": true,
+   "author": "Demo reviewer #33",
+   "rating": 5,
+   "title": "A gift that landed",
+   "body": "Bought this for my sister's birthday with her initials on the front. She has not taken it off.",
+   "finish": "Gold",
+   "date": "2026-06-23"
+  },
+  {
+   "id": 34,
+   "demo": true,
+   "author": "Demo reviewer #34",
+   "rating": 5,
+   "title": "Perfect date engraving",
+   "body": "We engraved our wedding date on the back. Crisp numbers and easy to read.",
+   "finish": "Rose gold",
+   "date": "2026-12-05"
+  },
+  {
+   "id": 35,
+   "demo": true,
+   "author": "Demo reviewer #35",
+   "rating": 2,
+   "title": "Light engraving",
+   "body": "The engraving is quite faint and hard to read in some light.",
+   "finish": "Rose gold",
+   "date": "2026-11-25"
+  },
+  {
+   "id": 36,
+   "demo": true,
+   "author": "Demo reviewer #36",
+   "rating": 5,
+   "title": "Beautiful finish",
+   "body": "The gold tone is warm and even. Chain feels sturdy and the clasp is easy to use.",
+   "finish": "Rose gold",
+   "date": "2026-09-04"
+  },
+  {
+   "id": 37,
+   "demo": true,
+   "author": "Demo reviewer #37",
+   "rating": 4,
+   "title": "Good gift",
+   "body": "Looks lovely on. The polished surface does show fingerprints, so I keep a cloth handy.",
+   "finish": "Silver",
+   "date": "2026-06-17"
+  },
+  {
+   "id": 38,
+   "demo": true,
+   "author": "Demo reviewer #38",
+   "rating": 5,
+   "title": "Beautiful finish",
+   "body": "The gold tone is warm and even. Chain feels sturdy and the clasp is easy to use.",
+   "finish": "Silver",
+   "date": "2026-11-04"
+  },
+  {
+   "id": 39,
+   "demo": true,
+   "author": "Demo reviewer #39",
+   "rating": 5,
+   "title": "Worth the wait",
+   "body": "Took a few weeks to arrive, but it is clearly made to order and the result is lovely.",
+   "finish": "Rose gold",
+   "date": "2026-06-02"
+  },
+  {
+   "id": 40,
+   "demo": true,
+   "author": "Demo reviewer #40",
+   "rating": 5,
+   "title": "Lovely everyday piece",
+   "body": "Small enough to wear every day, and the mirror finish looks far more expensive than it was.",
+   "finish": "Gold",
+   "date": "2026-08-19"
+  },
+  {
+   "id": 41,
+   "demo": true,
+   "author": "Demo reviewer #41",
+   "rating": 5,
+   "title": "Exactly as previewed",
+   "body": "The engraving came out just like the preview. Clean lettering, centred, and the polished disc catches the light.",
+   "finish": "Gold",
+   "date": "2026-11-01"
+  },
+  {
+   "id": 42,
+   "demo": true,
+   "author": "Demo reviewer #42",
+   "rating": 5,
+   "title": "Beautiful finish",
+   "body": "The gold tone is warm and even. Chain feels sturdy and the clasp is easy to use.",
+   "finish": "Silver",
+   "date": "2026-09-10"
+  },
+  {
+   "id": 43,
+   "demo": true,
+   "author": "Demo reviewer #43",
+   "rating": 5,
+   "title": "A gift that landed",
+   "body": "Bought this for my sister's birthday with her initials on the front. She has not taken it off.",
+   "finish": "Gold",
+   "date": "2026-11-09"
+  },
+  {
+   "id": 44,
+   "demo": true,
+   "author": "Demo reviewer #44",
+   "rating": 4,
+   "title": "Really pretty",
+   "body": "Love the necklace. The engraving is slightly smaller than I imagined, but it reads clearly.",
+   "finish": "Silver",
+   "date": "2026-09-07"
+  },
+  {
+   "id": 45,
+   "demo": true,
+   "author": "Demo reviewer #45",
+   "rating": 4,
+   "title": "Happy with it",
+   "body": "The script lettering looks elegant. Would have liked a gift box included.",
+   "finish": "Gold",
+   "date": "2026-09-21"
+  },
+  {
+   "id": 46,
+   "demo": true,
+   "author": "Demo reviewer #46",
+   "rating": 4,
+   "title": "Good gift",
+   "body": "Looks lovely on. The polished surface does show fingerprints, so I keep a cloth handy.",
+   "finish": "Gold",
+   "date": "2026-06-23"
+  },
+  {
+   "id": 47,
+   "demo": true,
+   "author": "Demo reviewer #47",
+   "rating": 5,
+   "title": "Worth the wait",
+   "body": "Took a few weeks to arrive, but it is clearly made to order and the result is lovely.",
+   "finish": "Rose gold",
+   "date": "2026-07-12"
+  },
+  {
+   "id": 48,
+   "demo": true,
+   "author": "Demo reviewer #48",
+   "rating": 4,
+   "title": "Good gift",
+   "body": "Looks lovely on. The polished surface does show fingerprints, so I keep a cloth handy.",
+   "finish": "Silver",
+   "date": "2026-10-09"
+  },
+  {
+   "id": 49,
+   "demo": true,
+   "author": "Demo reviewer #49",
+   "rating": 5,
+   "title": "Lovely everyday piece",
+   "body": "Small enough to wear every day, and the mirror finish looks far more expensive than it was.",
+   "finish": "Rose gold",
+   "date": "2026-11-30"
+  },
+  {
+   "id": 50,
+   "demo": true,
+   "author": "Demo reviewer #50",
+   "rating": 4,
+   "title": "Happy with it",
+   "body": "The script lettering looks elegant. Would have liked a gift box included.",
+   "finish": "Gold",
+   "date": "2026-07-11"
+  },
+  {
+   "id": 51,
+   "demo": true,
+   "author": "Demo reviewer #51",
+   "rating": 4,
+   "title": "Really pretty",
+   "body": "Love the necklace. The engraving is slightly smaller than I imagined, but it reads clearly.",
+   "finish": "Silver",
+   "date": "2026-06-28"
+  },
+  {
+   "id": 52,
+   "demo": true,
+   "author": "Demo reviewer #52",
+   "rating": 5,
+   "title": "A gift that landed",
+   "body": "Bought this for my sister's birthday with her initials on the front. She has not taken it off.",
+   "finish": "Gold",
+   "date": "2026-11-18"
+  },
+  {
+   "id": 53,
+   "demo": true,
+   "author": "Demo reviewer #53",
+   "rating": 5,
+   "title": "Beautiful finish",
+   "body": "The gold tone is warm and even. Chain feels sturdy and the clasp is easy to use.",
+   "finish": "Rose gold",
+   "date": "2026-10-04"
+  },
+  {
+   "id": 54,
+   "demo": true,
+   "author": "Demo reviewer #54",
+   "rating": 5,
+   "title": "Lovely everyday piece",
+   "body": "Small enough to wear every day, and the mirror finish looks far more expensive than it was.",
+   "finish": "Gold",
+   "date": "2026-10-03"
+  },
+  {
+   "id": 55,
+   "demo": true,
+   "author": "Demo reviewer #55",
+   "rating": 4,
+   "title": "Happy with it",
+   "body": "The script lettering looks elegant. Would have liked a gift box included.",
+   "finish": "Rose gold",
+   "date": "2026-06-01"
+  },
+  {
+   "id": 56,
+   "demo": true,
+   "author": "Demo reviewer #56",
+   "rating": 5,
+   "title": "Lovely everyday piece",
+   "body": "Small enough to wear every day, and the mirror finish looks far more expensive than it was.",
+   "finish": "Gold",
+   "date": "2026-10-14"
+  },
+  {
+   "id": 57,
+   "demo": true,
+   "author": "Demo reviewer #57",
+   "rating": 4,
+   "title": "Happy with it",
+   "body": "The script lettering looks elegant. Would have liked a gift box included.",
+   "finish": "Rose gold",
+   "date": "2026-08-22"
+  },
+  {
+   "id": 58,
+   "demo": true,
+   "author": "Demo reviewer #58",
+   "rating": 5,
+   "title": "Beautiful finish",
+   "body": "The gold tone is warm and even. Chain feels sturdy and the clasp is easy to use.",
+   "finish": "Rose gold",
+   "date": "2026-12-03"
+  },
+  {
+   "id": 59,
+   "demo": true,
+   "author": "Demo reviewer #59",
+   "rating": 1,
+   "title": "Disappointed",
+   "body": "Chain tangled badly in transit and the clasp was stiff.",
+   "finish": "Silver",
+   "date": "2026-08-18"
+  },
+  {
+   "id": 60,
+   "demo": true,
+   "author": "Demo reviewer #60",
+   "rating": 3,
+   "title": "Nice but small",
+   "body": "Pretty necklace, but the pendant is smaller than I expected. Check the 20 mm size first.",
+   "finish": "Gold",
+   "date": "2026-06-15"
+  },
+  {
+   "id": 61,
+   "demo": true,
+   "author": "Demo reviewer #61",
+   "rating": 5,
+   "title": "Exactly as previewed",
+   "body": "The engraving came out just like the preview. Clean lettering, centred, and the polished disc catches the light.",
+   "finish": "Rose gold",
+   "date": "2026-08-08"
+  },
+  {
+   "id": 62,
+   "demo": true,
+   "author": "Demo reviewer #62",
+   "rating": 4,
+   "title": "Happy with it",
+   "body": "The script lettering looks elegant. Would have liked a gift box included.",
+   "finish": "Silver",
+   "date": "2026-10-10"
+  },
+  {
+   "id": 63,
+   "demo": true,
+   "author": "Demo reviewer #63",
+   "rating": 3,
+   "title": "Okay overall",
+   "body": "The engraving is fine but lighter than in the photos. Still a nice everyday piece.",
+   "finish": "Silver",
+   "date": "2026-10-19"
+  },
+  {
+   "id": 64,
+   "demo": true,
+   "author": "Demo reviewer #64",
+   "rating": 5,
+   "title": "A gift that landed",
+   "body": "Bought this for my sister's birthday with her initials on the front. She has not taken it off.",
+   "finish": "Gold",
+   "date": "2026-06-28"
+  },
+  {
+   "id": 65,
+   "demo": true,
+   "author": "Demo reviewer #65",
+   "rating": 5,
+   "title": "Perfect date engraving",
+   "body": "We engraved our wedding date on the back. Crisp numbers and easy to read.",
+   "finish": "Gold",
+   "date": "2026-06-04"
+  },
+  {
+   "id": 66,
+   "demo": true,
+   "author": "Demo reviewer #66",
+   "rating": 5,
+   "title": "Lovely everyday piece",
+   "body": "Small enough to wear every day, and the mirror finish looks far more expensive than it was.",
+   "finish": "Silver",
+   "date": "2026-10-24"
+  },
+  {
+   "id": 67,
+   "demo": true,
+   "author": "Demo reviewer #67",
+   "rating": 5,
+   "title": "Worth the wait",
+   "body": "Took a few weeks to arrive, but it is clearly made to order and the result is lovely.",
+   "finish": "Gold",
+   "date": "2026-08-24"
+  },
+  {
+   "id": 68,
+   "demo": true,
+   "author": "Demo reviewer #68",
+   "rating": 5,
+   "title": "Perfect date engraving",
+   "body": "We engraved our wedding date on the back. Crisp numbers and easy to read.",
+   "finish": "Silver",
+   "date": "2026-08-29"
+  },
+  {
+   "id": 69,
+   "demo": true,
+   "author": "Demo reviewer #69",
+   "rating": 1,
+   "title": "Arrived late",
+   "body": "Missed the birthday it was meant for. The necklace is fine but it came too late.",
+   "finish": "Gold",
+   "date": "2026-12-07"
+  },
+  {
+   "id": 70,
+   "demo": true,
+   "author": "Demo reviewer #70",
+   "rating": 3,
+   "title": "Nice but small",
+   "body": "Pretty necklace, but the pendant is smaller than I expected. Check the 20 mm size first.",
+   "finish": "Rose gold",
+   "date": "2026-07-25"
+  },
+  {
+   "id": 71,
+   "demo": true,
+   "author": "Demo reviewer #71",
+   "rating": 5,
+   "title": "Exactly as previewed",
+   "body": "The engraving came out just like the preview. Clean lettering, centred, and the polished disc catches the light.",
+   "finish": "Rose gold",
+   "date": "2026-09-22"
+  },
+  {
+   "id": 72,
+   "demo": true,
+   "author": "Demo reviewer #72",
+   "rating": 5,
+   "title": "Lovely everyday piece",
+   "body": "Small enough to wear every day, and the mirror finish looks far more expensive than it was.",
+   "finish": "Silver",
+   "date": "2026-09-07"
+  },
+  {
+   "id": 73,
+   "demo": true,
+   "author": "Demo reviewer #73",
+   "rating": 5,
+   "title": "Worth the wait",
+   "body": "Took a few weeks to arrive, but it is clearly made to order and the result is lovely.",
+   "finish": "Gold",
+   "date": "2026-07-15"
+  },
+  {
+   "id": 74,
+   "demo": true,
+   "author": "Demo reviewer #74",
+   "rating": 5,
+   "title": "Perfect date engraving",
+   "body": "We engraved our wedding date on the back. Crisp numbers and easy to read.",
+   "finish": "Rose gold",
+   "date": "2026-10-25"
+  },
+  {
+   "id": 75,
+   "demo": true,
+   "author": "Demo reviewer #75",
+   "rating": 5,
+   "title": "Perfect date engraving",
+   "body": "We engraved our wedding date on the back. Crisp numbers and easy to read.",
+   "finish": "Rose gold",
+   "date": "2026-08-31"
+  },
+  {
+   "id": 76,
+   "demo": true,
+   "author": "Demo reviewer #76",
+   "rating": 4,
+   "title": "Good gift",
+   "body": "Looks lovely on. The polished surface does show fingerprints, so I keep a cloth handy.",
+   "finish": "Silver",
+   "date": "2026-09-16"
+  },
+  {
+   "id": 77,
+   "demo": true,
+   "author": "Demo reviewer #77",
+   "rating": 2,
+   "title": "Not quite what I hoped",
+   "body": "The lettering style was different from what I chose in the preview.",
+   "finish": "Rose gold",
+   "date": "2026-09-19"
+  },
+  {
+   "id": 78,
+   "demo": true,
+   "author": "Demo reviewer #78",
+   "rating": 5,
+   "title": "Exactly as previewed",
+   "body": "The engraving came out just like the preview. Clean lettering, centred, and the polished disc catches the light.",
+   "finish": "Rose gold",
+   "date": "2026-06-23"
+  },
+  {
+   "id": 79,
+   "demo": true,
+   "author": "Demo reviewer #79",
+   "rating": 5,
+   "title": "Exactly as previewed",
+   "body": "The engraving came out just like the preview. Clean lettering, centred, and the polished disc catches the light.",
+   "finish": "Rose gold",
+   "date": "2026-08-08"
+  },
+  {
+   "id": 80,
+   "demo": true,
+   "author": "Demo reviewer #80",
+   "rating": 5,
+   "title": "Beautiful finish",
+   "body": "The gold tone is warm and even. Chain feels sturdy and the clasp is easy to use.",
+   "finish": "Rose gold",
+   "date": "2026-09-11"
+  },
+  {
+   "id": 81,
+   "demo": true,
+   "author": "Demo reviewer #81",
+   "rating": 5,
+   "title": "Beautiful finish",
+   "body": "The gold tone is warm and even. Chain feels sturdy and the clasp is easy to use.",
+   "finish": "Silver",
+   "date": "2026-10-12"
+  },
+  {
+   "id": 82,
+   "demo": true,
+   "author": "Demo reviewer #82",
+   "rating": 5,
+   "title": "Worth the wait",
+   "body": "Took a few weeks to arrive, but it is clearly made to order and the result is lovely.",
+   "finish": "Silver",
+   "date": "2026-09-25"
+  },
+  {
+   "id": 83,
+   "demo": true,
+   "author": "Demo reviewer #83",
+   "rating": 5,
+   "title": "Lovely everyday piece",
+   "body": "Small enough to wear every day, and the mirror finish looks far more expensive than it was.",
+   "finish": "Silver",
+   "date": "2026-10-12"
+  },
+  {
+   "id": 84,
+   "demo": true,
+   "author": "Demo reviewer #84",
+   "rating": 5,
+   "title": "Lovely everyday piece",
+   "body": "Small enough to wear every day, and the mirror finish looks far more expensive than it was.",
+   "finish": "Gold",
+   "date": "2026-06-03"
+  },
+  {
+   "id": 85,
+   "demo": true,
+   "author": "Demo reviewer #85",
+   "rating": 3,
+   "title": "Nice but small",
+   "body": "Pretty necklace, but the pendant is smaller than I expected. Check the 20 mm size first.",
+   "finish": "Silver",
+   "date": "2026-10-24"
+  },
+  {
+   "id": 86,
+   "demo": true,
+   "author": "Demo reviewer #86",
+   "rating": 5,
+   "title": "Beautiful finish",
+   "body": "The gold tone is warm and even. Chain feels sturdy and the clasp is easy to use.",
+   "finish": "Gold",
+   "date": "2026-12-06"
+  },
+  {
+   "id": 87,
+   "demo": true,
+   "author": "Demo reviewer #87",
+   "rating": 5,
+   "title": "A gift that landed",
+   "body": "Bought this for my sister's birthday with her initials on the front. She has not taken it off.",
+   "finish": "Rose gold",
+   "date": "2026-11-25"
+  },
+  {
+   "id": 88,
+   "demo": true,
+   "author": "Demo reviewer #88",
+   "rating": 5,
+   "title": "Lovely everyday piece",
+   "body": "Small enough to wear every day, and the mirror finish looks far more expensive than it was.",
+   "finish": "Rose gold",
+   "date": "2026-07-21"
+  },
+  {
+   "id": 89,
+   "demo": true,
+   "author": "Demo reviewer #89",
+   "rating": 3,
+   "title": "Slow delivery",
+   "body": "The necklace itself is good. It took nearly four weeks to arrive.",
+   "finish": "Silver",
+   "date": "2026-11-27"
+  },
+  {
+   "id": 90,
+   "demo": true,
+   "author": "Demo reviewer #90",
+   "rating": 5,
+   "title": "A gift that landed",
+   "body": "Bought this for my sister's birthday with her initials on the front. She has not taken it off.",
+   "finish": "Silver",
+   "date": "2026-11-19"
+  },
+  {
+   "id": 91,
+   "demo": true,
+   "author": "Demo reviewer #91",
+   "rating": 4,
+   "title": "Good gift",
+   "body": "Looks lovely on. The polished surface does show fingerprints, so I keep a cloth handy.",
+   "finish": "Silver",
+   "date": "2026-11-12"
+  },
+  {
+   "id": 92,
+   "demo": true,
+   "author": "Demo reviewer #92",
+   "rating": 2,
+   "title": "Not quite what I hoped",
+   "body": "The lettering style was different from what I chose in the preview.",
+   "finish": "Silver",
+   "date": "2026-09-02"
+  },
+  {
+   "id": 93,
+   "demo": true,
+   "author": "Demo reviewer #93",
+   "rating": 4,
+   "title": "Really pretty",
+   "body": "Love the necklace. The engraving is slightly smaller than I imagined, but it reads clearly.",
+   "finish": "Gold",
+   "date": "2026-06-24"
+  },
+  {
+   "id": 94,
+   "demo": true,
+   "author": "Demo reviewer #94",
+   "rating": 5,
+   "title": "Perfect date engraving",
+   "body": "We engraved our wedding date on the back. Crisp numbers and easy to read.",
+   "finish": "Gold",
+   "date": "2026-10-10"
+  },
+  {
+   "id": 95,
+   "demo": true,
+   "author": "Demo reviewer #95",
+   "rating": 4,
+   "title": "Happy with it",
+   "body": "The script lettering looks elegant. Would have liked a gift box included.",
+   "finish": "Gold",
+   "date": "2026-08-15"
+  },
+  {
+   "id": 96,
+   "demo": true,
+   "author": "Demo reviewer #96",
+   "rating": 5,
+   "title": "Beautiful finish",
+   "body": "The gold tone is warm and even. Chain feels sturdy and the clasp is easy to use.",
+   "finish": "Gold",
+   "date": "2026-08-14"
+  },
+  {
+   "id": 97,
+   "demo": true,
+   "author": "Demo reviewer #97",
+   "rating": 5,
+   "title": "Worth the wait",
+   "body": "Took a few weeks to arrive, but it is clearly made to order and the result is lovely.",
+   "finish": "Gold",
+   "date": "2026-08-15"
+  },
+  {
+   "id": 98,
+   "demo": true,
+   "author": "Demo reviewer #98",
+   "rating": 3,
+   "title": "Slow delivery",
+   "body": "The necklace itself is good. It took nearly four weeks to arrive.",
+   "finish": "Silver",
+   "date": "2026-11-28"
+  },
+  {
+   "id": 99,
+   "demo": true,
+   "author": "Demo reviewer #99",
+   "rating": 1,
+   "title": "Arrived late",
+   "body": "Missed the birthday it was meant for. The necklace is fine but it came too late.",
+   "finish": "Gold",
+   "date": "2026-09-10"
+  },
+  {
+   "id": 100,
+   "demo": true,
+   "author": "Demo reviewer #100",
+   "rating": 5,
+   "title": "Beautiful finish",
+   "body": "The gold tone is warm and even. Chain feels sturdy and the clasp is easy to use.",
+   "finish": "Rose gold",
+   "date": "2026-06-04"
+  }
+ ]
+}

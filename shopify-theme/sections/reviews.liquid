@@ -31,28 +31,64 @@
       {%- if section.settings.text != blank and count > 0 %}<p>{{ section.settings.text }}</p>{% endif -%}
     </div>
 
-    {%- if count > 0 -%}
-      <div class="reviews__summary" data-reveal>
-        <p class="reviews__avg">{{ avg | round: 1 }}</p>
-        <div>
-          {%- render 'stars', rating: avg, scale: scale -%}
-          <p class="reviews__count">Based on {{ count }} review{% if count != 1 %}s{% endif %}</p>
-          {%- if section.settings.source_note != blank %}<p class="fine">{{ section.settings.source_note }}</p>{% endif -%}
+    {%- if request.design_mode and section.settings.demo_in_editor -%}
+      {%- comment -%} Editor-only preview. Fictional DEMO data; never rendered for customers or in structured data. {%- endcomment -%}
+      <div class="rb" data-review-browser data-src="{{ 'demo-reviews.json' | asset_url }}">
+        <p class="rb-demo-label">Demo reviews — preview only</p>
+        <p class="fine rb-demo-note">Fictional examples, shown only here in the theme editor. Customers never see them.</p>
+        <div class="rb-summary">
+          <div class="rb-summary__score">
+            <p class="reviews__avg" data-rb-avg></p>
+            <div data-rb-avg-stars></div>
+            <p class="reviews__count" data-rb-total></p>
+          </div>
+          <div class="rb-dist" data-rb-dist></div>
+        </div>
+        <div class="rb-controls">
+          <div class="rb-filters" data-rb-filters role="group" aria-label="Filter by rating"></div>
+          <div class="rb-tools">
+            <label class="sr-only" for="rb-search-{{ section.id }}">Search reviews</label>
+            <input class="input" type="search" id="rb-search-{{ section.id }}" data-rb-search placeholder="Search reviews" autocomplete="off">
+            <label class="sr-only" for="rb-sort-{{ section.id }}">Sort reviews</label>
+            <select class="input" id="rb-sort-{{ section.id }}" data-rb-sort>
+              <option value="newest">Newest first</option>
+              <option value="highest">Highest rated</option>
+              <option value="lowest">Lowest rated</option>
+            </select>
+          </div>
+        </div>
+        <p class="rb-status" data-rb-status aria-live="polite"></p>
+        <div class="rb-list" data-rb-list></div>
+        <div class="rb-foot">
+          <button type="button" class="rb-more" data-rb-more hidden>Load more reviews</button>
+          <p class="rb-done" data-rb-done hidden>You’ve seen all reviews.</p>
         </div>
       </div>
-    {%- endif -%}
+      <script src="{{ 'review-browser.js' | asset_url }}" defer></script>
+    {%- else -%}
+    {%- if count > 0 -%}
+        <div class="reviews__summary" data-reveal>
+          <p class="reviews__avg">{{ avg | round: 1 }}</p>
+          <div>
+            {%- render 'stars', rating: avg, scale: scale -%}
+            <p class="reviews__count">Based on {{ count }} review{% if count != 1 %}s{% endif %}</p>
+            {%- if section.settings.source_note != blank %}<p class="fine">{{ section.settings.source_note }}</p>{% endif -%}
+          </div>
+        </div>
+      {%- endif -%}
 
-    {%- if section.blocks.size > 0 -%}
-      <div class="reviews__app">
-        {%- for block in section.blocks -%}{% render block %}{%- endfor -%}
-      </div>
-    {%- endif -%}
+      {%- if section.blocks.size > 0 -%}
+        <div class="reviews__app">
+          {%- for block in section.blocks -%}{% render block %}{%- endfor -%}
+        </div>
+      {%- endif -%}
 
-    {%- if count == 0 -%}
-      <div class="reviews-empty"{% if section.blocks.size > 0 %} style="margin-top:24px"{% endif %}>
-        <p class="h3" style="margin:0">{{ section.settings.empty_title }}</p>
-        <p>{{ section.settings.empty_text }}</p>
-      </div>
+      {%- if count == 0 -%}
+        <div class="reviews-empty"{% if section.blocks.size > 0 %} style="margin-top:24px"{% endif %}>
+          <p class="h3" style="margin:0">{{ section.settings.empty_title }}</p>
+          <p>{{ section.settings.empty_text }}</p>
+        </div>
+      {%- endif -%}
     {%- endif -%}
   </div>
 </section>
@@ -65,6 +101,7 @@
     { "type": "text", "id": "heading", "label": "Heading", "default": "Loved for the little details." },
     { "type": "textarea", "id": "text", "label": "Supporting text", "default": "Real feedback from customers who have made this necklace their own." },
     { "type": "text", "id": "source_note", "label": "Source note", "default": "Reviews are collected from Keep Close customers after delivery. We publish every genuine review." },
+    { "type": "checkbox", "id": "demo_in_editor", "label": "Preview with demo reviews in the theme editor", "default": true, "info": "Shows 100 fictional DEMO reviews only while you're in Customize, to preview the layout. Customers never see them." },
     { "type": "text", "id": "empty_title", "label": "No-reviews title", "default": "Our first reviews are on their way." },
     { "type": "textarea", "id": "empty_text", "label": "No-reviews text", "default": "We only publish genuine reviews from verified customers. They’ll appear here as our first necklaces reach their new owners." },
     { "type": "paragraph", "content": "Add your reviews app's widget here (Add block → Judge.me → Review Widget). Only publish genuine reviews. Reviews imported from a supplier must be labelled as such." }
