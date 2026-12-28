@@ -7,13 +7,24 @@ The supplier engraves names on this necklace (SKU CJLX1550569), one piece at a t
 The theme writes the engraving into the Shopify **order note**, and the CJ app carries it to CJ's
 **Remark** column automatically, e.g. `ENGRAVING KC-PC93F3 — Silver x1 Front: "Test" Back: "13.11.26" …`.
 
-1. **CJ → Store Orders.** New orders appear within minutes (or press **Sync Store Orders**).
+1. **CJ → Store Orders** (`cjdropshipping.com/mine/dropshipping/orderList?orderType=3&childType=1`),
+   **Imported** tab. New orders appear within minutes (or press **Sync Store Orders**).
 2. Check the **Remark** shows the engraving.
-3. Check the shipping method is a **tracked** one.
-4. Tick the order → **Add to Orders Picking** → submit → **pay**. Unpaid orders don't move.
-5. CJ engraves and ships; tracking returns to Shopify and the customer gets the shipping email.
+3. Check the shipping method is a **tracked** one (CJPacket).
+4. Tick the order → **Add to Orders Picking**. The order then leaves the Imported list.
+5. **Find it again:** type the order number **with the #** (e.g. `#1002`, plain `1002` finds nothing)
+   in the order-number box and press **Search All**. Status should read *Orders Picking*.
+   The page is wide: zoom out with **Ctrl + −** to see the **Status** and **Action** columns.
+6. Use the button in the **Action** column → submit → **pay**. Unpaid orders don't move.
+   You'll see a *Payment Successful* page.
+7. CJ engraves and ships; tracking returns to Shopify and the customer gets the shipping email.
+   **Don't** press *Mark as fulfilled* or *Request fulfillment* in Shopify.
 
-Cost seen on the first order: US$1.95 product + US$4.78 CJPacket shipping from China = US$6.73
+Pages that are **not** where new orders live: *Undelivered Orders* (resends of lost parcels),
+the purchase cart (samples/wholesale stock), and the tabs right of the **|** divider
+(All, Awaiting Payment, Pending… — these count orders that are already paid).
+
+Cost seen: #1001 (test) US$1.95 product + US$4.78 CJPacket = US$6.73; #1002 (first sale) US$1.95 + US$5.35 = US$7.30
 (engraving charge, if any, to be confirmed with the supplier).
 
 ## If the Remark is ever missing — manual fallback
